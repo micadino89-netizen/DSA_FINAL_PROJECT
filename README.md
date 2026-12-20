@@ -99,7 +99,7 @@ The following diagrams show the connections between all locations.
 
 ### 4.1 Interactive Network Diagram (Mermaid)
 
-```mermaid
+```
 graph TD
     N0["Brgy. Guindaulan"]
     N1["Brgy. Kailingan"]
